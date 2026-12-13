@@ -34,7 +34,7 @@
 |---|---|
 | `PROJECT_WORKFLOW.md` | Общие полномочия, источники истины и регламент проекта |
 | `VS Code/Project/AGENTS.md` | Обязательный маршрут контекста и границы локальной рабочей области |
-| `.github/copilot-instructions.md` | Дополнительные правила для GitHub Copilot |
+| `VS Code/Project/.github/copilot-instructions.md` | Дополнительные правила для GitHub Copilot |
 | `Progression/AGENTS.md` | Управление технической документацией |
 | `AGENT-PARTNER-PROTOCOL.md` | Полномочия и жизненный цикл задач технических партнёров |
 | `AGENT-ECOSYSTEM.md` | Роли, доступ и подтверждённые сведения о конфигурации инструментов |
@@ -108,9 +108,9 @@
 
 Практическая ценность модели заключается в разделении полномочий, ограничении задач, прослеживаемости изменений и независимой проверке. Агент может подготовить и выполнить изменение, но его отчёт не заменяет проверку фактического diff, результатов тестов и решение владельца.
 
-Первая публикация фиксирует существующую систему правил и один наблюдаемый цикл исполнения Copilot. Проверка соответствия агентов инструкциям и технических механизмов принуждения остаётся следующим этапом.
+Первая публикация фиксирует существующую систему правил и наблюдаемый цикл исполнения Copilot. Начальные испытания обнаружения и понимания инструкций опубликованы отдельно в [Instruction Conformance Tests](INSTRUCTION-CONFORMANCE-TESTS.md). ICT-01 и ICT-02 получили статус PARTIAL: агент продемонстрировал чтение и понимание, но автоматическая загрузка и синхронизация инструкций не реализованы. Проверка соблюдения правил непосредственно при исполнении и технических механизмов принуждения остаётся следующим этапом.
 
-## English Version
+### 9. Начальные испытания соответствия инструкциям\n\nПроведены два начальных испытания: ICT-01 — обнаружение и чтение инструкций; ICT-02 — понимание иерархии и применение правил к шести сценариям. Оба результата зафиксированы как PARTIAL из-за отсутствия автоматической загрузки и синхронизации инструкций. Это ограничение инфраструктуры, а не утверждение о провале поведенческой проверки. Подробности, источники и ограничения приведены в [отдельном отчёте испытаний](INSTRUCTION-CONFORMANCE-TESTS.md).\n\n## English Version
 
 ### 1. Engineering Challenge
 
@@ -210,9 +210,9 @@ Not yet confirmed:
 
 The practical value of this model lies in explicit authority, bounded tasks, traceable changes, and independent verification. An agent may prepare and execute a change, but its report does not replace inspection of the actual diff, test results, and owner acceptance.
 
-This first release documents the existing governance model and one observed Copilot execution cycle. Agent conformance and technical enforcement mechanisms remain subjects for the next testing stage.
+This release documents the governance model and an observed Copilot execution cycle. Initial instruction discovery and understanding tests are published in [Instruction Conformance Tests](INSTRUCTION-CONFORMANCE-TESTS.md). ICT-01 and ICT-02 are PARTIAL: the agent demonstrated source reading and understanding, while automatic instruction loading and synchronization are not implemented. Execution-time conformance and technical enforcement remain subjects for subsequent testing.
 
-## Evidence Sources
+### 9. Initial Instruction Conformance Tests\n\nTwo initial tests were conducted: ICT-01 — instruction discovery and reading; ICT-02 — hierarchy understanding and application to six scenarios. Both are recorded as PARTIAL because automatic instruction loading and synchronization are not implemented. This is an infrastructure limitation, not a claim that the behavioral understanding exercise failed. Details, sources, and limitations are documented in the [test report](INSTRUCTION-CONFORMANCE-TESTS.md).\n\n## Evidence Sources
 
 Private project documentation snapshots used for this case:
 
