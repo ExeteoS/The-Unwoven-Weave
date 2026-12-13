@@ -10,8 +10,9 @@ This section documents selected engineering work from Loom of Echo. Each case co
 - [Procedural Generation: Building a Valid Route Graph](procedural-generation/README.md) — generation pipeline, deterministic RNG streams, graph reachability validation, and focused test evidence.
   - [Процедурная генерация: построение корректного графа маршрута](procedural-generation/README.md) — pipeline генерации, независимые RNG-потоки, проверка связности и результаты тестирования.
 
-- [Persistence & Recovery: Checkpoint-Based Expedition Continuity](persistence-recovery/README.md) — checkpoint lifecycle, safe action boundaries, Pass snapshot validation, recovery without regeneration, and focused verification with one fixture-related failure.
+- [Persistence & Recovery: Checkpoint-Based Expedition Continuity](persistence-recovery/README.md) — checkpoint lifecycle, safe action boundaries, Pass snapshot validation, recovery without regeneration, and focused verification with one known test failure tracked for refactoring.
   - [Сохранение и восстановление: непрерывность Expedition на основе контрольных точек](persistence-recovery/README.md) — жизненный цикл checkpoint, безопасные границы действий, проверка Pass snapshot, восстановление без повторной генерации и результаты фокусированных тестов.
+  - [Evidence Registry / Реестр доказательств](persistence-recovery/EVIDENCE-REGISTRY.md) — claim-to-source mapping, test results, limitations, and case closure record.
 
 ## Publication principles / Принципы публикации
 
