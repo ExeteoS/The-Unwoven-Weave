@@ -246,3 +246,10 @@ The Loom of Echo source repository is private. Only small, reviewed excerpts and
 **Source baseline:** `Integration` · `5e816568a1e939e774e1f4f9d4968b3cbfd90cae`  
 **Source baseline date:** 2026-12-13  
 **Verification status:** source snapshots inspected; post-publication tests pending.
+
+
+## Related engineering cases / Связанные инженерные кейсы
+
+- [Persistence & Recovery](../persistence-recovery/README.md) — profile persistence, export/import, and recovery boundaries.
+- [Procedural Generation](../procedural-generation/README.md) — an example of a separate subsystem with focused implementation and test evidence.
+- [AI Agent Governance & Verification](../ai-agent-workflow/README.md) — the bounded AI-assisted workflow used to organize implementation, documentation, and review.
