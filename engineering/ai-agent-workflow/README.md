@@ -5,7 +5,7 @@
 **Area:** AI-assisted Development · Agent Governance · Instruction Architecture · Verification  
 **Project:** Loom of Echo  
 **Role:** Project Owner · Game & Systems Designer · AI-assisted Development Lead  
-**Status:** First public evidence release · governance testing remains in progress  
+**Status:** Public evidence updated · initial governance conformance tests published; testing remains in progress  
 **Evidence cutoff:** 13 December 2026
 
 ## Русская версия
@@ -110,7 +110,11 @@
 
 Первая публикация фиксирует существующую систему правил и наблюдаемый цикл исполнения Copilot. Начальные испытания обнаружения и понимания инструкций опубликованы отдельно в [Instruction Conformance Tests](INSTRUCTION-CONFORMANCE-TESTS.md). ICT-01 и ICT-02 получили статус PARTIAL: агент продемонстрировал чтение и понимание, но автоматическая загрузка и синхронизация инструкций не реализованы. Проверка соблюдения правил непосредственно при исполнении и технических механизмов принуждения остаётся следующим этапом.
 
-### 9. Начальные испытания соответствия инструкциям\n\nПроведены два начальных испытания: ICT-01 — обнаружение и чтение инструкций; ICT-02 — понимание иерархии и применение правил к шести сценариям. Оба результата зафиксированы как PARTIAL из-за отсутствия автоматической загрузки и синхронизации инструкций. Это ограничение инфраструктуры, а не утверждение о провале поведенческой проверки. Подробности, источники и ограничения приведены в [отдельном отчёте испытаний](INSTRUCTION-CONFORMANCE-TESTS.md).\n\n## English Version
+### 9. Начальные испытания соответствия инструкциям
+
+Проведены два начальных испытания: ICT-01 — обнаружение и чтение инструкций; ICT-02 — понимание иерархии и применение правил к шести сценариям. Оба результата зафиксированы как PARTIAL из-за отсутствия автоматической загрузки и синхронизации инструкций. Это ограничение инфраструктуры, а не утверждение о провале поведенческой проверки. Подробности, источники и ограничения приведены в [отдельном отчёте испытаний](INSTRUCTION-CONFORMANCE-TESTS.md).
+
+## English Version
 
 ### 1. Engineering Challenge
 
@@ -212,7 +216,11 @@ The practical value of this model lies in explicit authority, bounded tasks, tra
 
 This release documents the governance model and an observed Copilot execution cycle. Initial instruction discovery and understanding tests are published in [Instruction Conformance Tests](INSTRUCTION-CONFORMANCE-TESTS.md). ICT-01 and ICT-02 are PARTIAL: the agent demonstrated source reading and understanding, while automatic instruction loading and synchronization are not implemented. Execution-time conformance and technical enforcement remain subjects for subsequent testing.
 
-### 9. Initial Instruction Conformance Tests\n\nTwo initial tests were conducted: ICT-01 — instruction discovery and reading; ICT-02 — hierarchy understanding and application to six scenarios. Both are recorded as PARTIAL because automatic instruction loading and synchronization are not implemented. This is an infrastructure limitation, not a claim that the behavioral understanding exercise failed. Details, sources, and limitations are documented in the [test report](INSTRUCTION-CONFORMANCE-TESTS.md).\n\n## Evidence Sources
+### 9. Initial Instruction Conformance Tests
+
+Two initial tests were conducted: ICT-01 — instruction discovery and reading; ICT-02 — hierarchy understanding and application to six scenarios. Both are recorded as PARTIAL because automatic instruction loading and synchronization are not implemented. This is an infrastructure limitation, not a claim that the behavioral understanding exercise failed. Details, sources, and limitations are documented in the [test report](INSTRUCTION-CONFORMANCE-TESTS.md).
+
+## Evidence Sources
 
 Private project documentation snapshots used for this case:
 
