@@ -29,7 +29,7 @@ A documented rule is not automatically an enforced control. A test result is not
 | AG-02 | Phantasm and NeXuS are equal technical partners | Root workflow, partner protocol, ecosystem registry | POLICY | Documented role model; does not imply both are active local executors. |
 | AG-03 | Local agents have narrower permissions | Project AGENTS and ecosystem registry | POLICY | Local agents work only within assigned scope and workspace boundaries. |
 | AG-04 | Local-agent documentation edits require prior approval | Progression AGENTS and ecosystem registry | POLICY | Local implementation agents cannot independently modify canonical technical documentation. |
-| AG-05 | Copilot has a dedicated instruction file | `.github/copilot-instructions.md` | VERIFIED | Repository instruction file exists; actual loading remains unverified. |
+| AG-05 | Copilot has a dedicated instruction file | `VS Code/Project/.github/copilot-instructions.md` | VERIFIED | Repository instruction file exists; actual loading remains unverified. |
 | AG-06 | Task lifecycle is explicitly defined | Partner protocol | POLICY | Owner approval, verification, reporting, and owner acceptance are distinct stages. |
 | AG-07 | Git write operations require separate authorization | Partner protocol and workspace instructions | POLICY | Organizational permission boundary; automatic blocking is not claimed. |
 | AG-08 | Agent reports require independent inspection | Partner protocol and automation stack | POLICY | Reports are evidence to inspect, not proof. |
@@ -58,7 +58,7 @@ The following private `Integration` branch document snapshots were used for this
 |---|---|
 | `PROJECT_WORKFLOW.md` | `3ee247fb90628aec8badbc710e1b568a4de6602d` |
 | `VS Code/Project/AGENTS.md` | `9d631640dbcc356344c10a6164b1ce9321f26a68` |
-| `.github/copilot-instructions.md` | `044473301fcc1ff5466d6596fc594d4b4acf30a3` |
+| `VS Code/Project/.github/copilot-instructions.md` | `044473301fcc1ff5466d6596fc594d4b4acf30a3` |
 | `Progression/AGENTS.md` | `0ed368c410f0fe7ef2acd284977b059f646c3be2` |
 | `AGENT-PARTNER-PROTOCOL.md` | `8314f0d00ac9e556793656fe40fe66291465f144` |
 | `AGENT-ECOSYSTEM.md` | `9a3de6e1d9ade9517dba777735f95464aef0e251` |
@@ -169,6 +169,6 @@ Detailed report: [Instruction Discovery & Understanding — Initial Conformance 
 
 The PARTIAL status reflects the incomplete instruction-management infrastructure. It does not mean that Copilot failed the demonstrated understanding scenarios.
 
-The canonical Copilot instruction path is `VS Code/Project/.github/copilot-instructions.md`. A repository-root `.github/copilot-instructions.md` does not exist; the earlier path discrepancy is resolved.
+The canonical Copilot instruction path is `VS Code/Project/.github/copilot-instructions.md`. A repository-root `VS Code/Project/.github/copilot-instructions.md` does not exist; the earlier path discrepancy is resolved.
 
 Automatic instruction loading, change detection, synchronization, and active-session context refresh remain unimplemented or unverified. The planned Instruction Sync component is not a deployed capability.
