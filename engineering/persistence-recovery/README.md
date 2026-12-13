@@ -412,3 +412,11 @@ The Loom of Echo source repository is private. This public case contains only se
 **Source baseline:** private repository `Integration` · `332cb114132e6c2c260e4dbee5dc39325f4b21cd`  
 **Reported local test checkout:** `b692d7aab06e23ef488ff49bb29f8653f1541f2a`  
 **Verification scope:** two focused test files, 33/34 passed. The local terminal output was provided by the project owner; this is not presented as a CI result.
+
+
+## Related Engineering Cases / Связанные инженерные кейсы
+
+- [Procedural Generation](../procedural-generation/README.md) — covers the generation and validation of the route graph whose state must remain consistent through persistence and recovery.
+- [AI Agent Governance & Verification](../ai-agent-workflow/README.md) — documents the task boundaries, instruction model, and verification workflow used to organize AI-assisted engineering work. Its initial instruction tests are available in [Instruction Conformance Tests](../ai-agent-workflow/INSTRUCTION-CONFORMANCE-TESTS.md).
+
+Связанные направления: [Procedural Generation](../procedural-generation/README.md) описывает создание и проверку графа маршрута, а [AI Agent Governance & Verification](../ai-agent-workflow/README.md) — управление задачами, инструкциями и проверкой AI-assisted разработки.
