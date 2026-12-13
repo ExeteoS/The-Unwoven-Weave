@@ -4,7 +4,7 @@
 **Case ID:** LOE-AGENT-001  
 **Revision:** 0.3  
 **Evidence cutoff:** 13 December 2026  
-**Status:** First public evidence release
+**Status:** Public evidence updated — initial instruction conformance tests published
 
 ## 1. Evidence Status Model
 
@@ -169,6 +169,6 @@ Detailed report: [Instruction Discovery & Understanding — Initial Conformance 
 
 The PARTIAL status reflects the incomplete instruction-management infrastructure. It does not mean that Copilot failed the demonstrated understanding scenarios.
 
-The canonical Copilot instruction path is `VS Code/Project/.github/copilot-instructions.md`. A repository-root `VS Code/Project/.github/copilot-instructions.md` does not exist; the earlier path discrepancy is resolved.
+The canonical Copilot instruction path is `VS Code/Project/.github/copilot-instructions.md`. A repository-root `.github/copilot-instructions.md` does not exist; the earlier path discrepancy is resolved.
 
 Automatic instruction loading, change detection, synchronization, and active-session context refresh remain unimplemented or unverified. The planned Instruction Sync component is not a deployed capability.
