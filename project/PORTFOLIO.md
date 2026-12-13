@@ -84,7 +84,7 @@ AI-инструменты используются как участники и�
 | Character Lifecycle | Создание персонажа и управление его состоянием | Частичная реализация |
 | Persistence & Recovery | Сохранение состояния и восстановление экспедиции | Реализована основа, остаются ограничения |
 | Combat System | Тактические столкновения и обработка боевых состояний | Частичная реализация |
-| AI Agent Workflow | Инструкции, роли, декомпозиция и контроль работы AI-партнёров | Документированный и применяемый процесс |
+| AI Agent Workflow | Инструкции, роли, декомпозиция и контроль работы AI-партнёров | Документированный и применяемый процесс; одна ограниченная задача Copilot выполнена, приёмка diff ожидается |
 
 Опубликованы три инженерных кейса: [Процедурная генерация: построение корректного графа маршрута](https://github.com/ExeteoS/The-Unwoven-Weave/blob/portfolio/engineering-cases/engineering/procedural-generation/README.md), [Сохранение и восстановление: непрерывность Expedition на основе контрольных точек](https://github.com/ExeteoS/The-Unwoven-Weave/blob/portfolio/engineering-cases/engineering/persistence-recovery/README.md) и [Управление и проверка AI-агентов](https://github.com/ExeteoS/The-Unwoven-Weave/blob/portfolio/engineering-cases/engineering/ai-agent-workflow/README.md). Последний связывает проектные инструкции, реальные задачи Copilot и Claude, проверку изменений и ограничения текущей архитектуры.
 
@@ -221,7 +221,7 @@ This represents a documented and applied AI-assisted development workflow, not a
 | Character Lifecycle | Character creation and state management | Partially implemented |
 | Persistence & Recovery | State persistence and expedition recovery | Foundation implemented, limitations remain |
 | Combat System | Tactical encounters and combat-state handling | Partially implemented |
-| AI Agent Workflow | Instructions, roles, decomposition, and AI collaboration control | Documented and applied process |
+| AI Agent Workflow | Instructions, roles, decomposition, and AI collaboration control | Documented and applied; one bounded Copilot task executed, diff acceptance pending |
 
 Three engineering cases are now published: [Procedural Generation: Building a Valid Route Graph](https://github.com/ExeteoS/The-Unwoven-Weave/blob/portfolio/engineering-cases/engineering/procedural-generation/README.md), [Persistence & Recovery: Checkpoint-Based Expedition Continuity](https://github.com/ExeteoS/The-Unwoven-Weave/blob/portfolio/engineering-cases/engineering/persistence-recovery/README.md), and [AI Agent Governance & Verification](https://github.com/ExeteoS/The-Unwoven-Weave/blob/portfolio/engineering-cases/engineering/ai-agent-workflow/README.md). The new case connects project instructions, observed Copilot and Claude tasks, change verification, and current architecture limitations.
 
