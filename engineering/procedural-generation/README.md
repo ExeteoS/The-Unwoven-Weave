@@ -272,3 +272,11 @@ The Loom of Echo source repository is private. This public case includes small e
 
 **Source baseline:** `Integration` · `332cb114132e6c2c260e4dbee5dc39325f4b21cd`  
 **Verification:** local run of `node --test tests/map-graph.test.cjs`, result 12/12.
+
+
+## Related Engineering Cases / Связанные инженерные кейсы
+
+- [Persistence & Recovery](../persistence-recovery/README.md) — extends the engineering evidence from valid route generation to preserving and restoring expedition state across checkpoints.
+- [AI Agent Governance & Verification](../ai-agent-workflow/README.md) — documents the task boundaries, instruction model, and verification workflow used to organize AI-assisted engineering work. Its initial instruction tests are available in [Instruction Conformance Tests](../ai-agent-workflow/INSTRUCTION-CONFORMANCE-TESTS.md).
+
+Связанные направления: [Persistence & Recovery](../persistence-recovery/README.md) рассматривает сохранение и восстановление состояния экспедиции, а [AI Agent Governance & Verification](../ai-agent-workflow/README.md) описывает управление задачами, инструкциями и проверкой AI-assisted разработки.
