@@ -1,105 +1,278 @@
-# Loom of Echo — Technical Portfolio Case
+# Loom of Echo — Engineering Portfolio
 
-**Role represented:** Independent game designer and developer  
-**Project type:** Long-running independent game-development project  
-**Current artifact:** Browser-based prototype and public design documentation
+**Project:** Loom of Echo  
+**Author:** ExeteoS  
+**Role:** Project Owner · Game & Systems Designer · AI-assisted Development Lead  
+**Project type:** Independent game development  
+**Current artifact:** Browser-based playable prototype  
+**Portfolio:** [The Unwoven Weave](https://github.com/ExeteoS/The-Unwoven-Weave)
 
 ## Русская версия
 
-### Кратко о кейсе
+### 1. О проекте
 
-Loom of Echo — самостоятельный проект, в котором концепция игрового мира переводится в проверяемые игровые системы и работающий браузерный прототип.
+Loom of Echo — независимый игровой проект, направленный на создание исследовательского игрового опыта с развитием персонажа, тактическими столкновениями и последовательными экспедициями в изменяющейся игровой среде.
 
-Кейс демонстрирует не только идею игры, но и практический процесс: анализ требований, проектирование механик, разделение систем на подсистемы, интеграцию, тестирование и документирование решений.
+Проект объединяет элементы RPG, MUD, roguelite и систем стратегической подготовки. Его долгосрочная концепция предполагает развитие связанного игрового мира, в котором индивидуальные экспедиции становятся частью более масштабного опыта.
 
-### Области работы
+Текущий результат — работающий браузерный прототип, используемый для разработки, проверки и интеграции игровых систем.
 
-- **Game Design:** формирование игрового опыта, правил и взаимосвязей игровых систем.
-- **System Design:** декомпозиция механик, определение ответственности подсистем и проектирование их взаимодействия.
-- **Technical Design:** перевод проектных требований в структуру программной реализации.
-- **Prototyping:** разработка и последовательное расширение браузерного прототипа.
-- **Testing and Debugging:** проверка поведения систем, анализ регрессий и исправление ошибок.
-- **Documentation:** поддержание согласованности между концепцией, техническими решениями и фактическим состоянием проекта.
+### 2. Моя роль и зона ответственности
 
-### Инженерный подход
+Я выступаю владельцем проекта и отвечаю за перевод концепции в конкретную систему требований, решений и проверяемых результатов.
 
-Работа строится итеративно: одна система или ограниченная группа связанных изменений за этап. После реализации проверяется поведение, фиксируются решения и только затем начинается следующий этап.
+Основные направления работы:
 
-Приоритеты:
-- минимально достаточная реализация вместо преждевременного усложнения;
-- явные границы ответственности;
-- расширяемость без необоснованной абстракции;
-- тестируемость важных правил;
-- достоверная документация, соответствующая реализации.
+- формирование концепции и игрового дизайна;
+- системное проектирование игровых механик;
+- декомпозиция требований на ограниченные технические задачи;
+- определение ответственности и границ взаимодействия подсистем;
+- организация AI-assisted разработки;
+- подготовка инструкций, контекста и контрактов для AI-агентов;
+- координация работы технических партнёров;
+- проверка реализации, анализ результатов тестирования и приёмка изменений;
+- поддержание документации в соответствии с фактическим состоянием проекта.
 
-### Что демонстрирует проект
+### 3. Инженерный подход
 
-- способность переводить абстрактную концепцию в конкретные системные требования;
-- системное и аналитическое мышление;
-- проектирование взаимосвязанных игровых механик;
-- практическую работу с программной реализацией;
-- интеграцию и проверку изменений;
-- ведение технической документации и контроль развития проекта.
+Разработка ведётся итеративно, с контролем области изменений и проверкой результата каждого этапа.
 
-### Текущие ограничения
+Основной рабочий цикл:
 
-Проект находится на стадии прототипирования и разработки базового игрового цикла. Это не готовая коммерческая игра и не завершённая многопользовательская платформа. Публичный кейс намеренно не раскрывает закрытые формулы, подробные правила баланса, внутренние алгоритмы и материалы игрового мира.
+1. Анализ требований и текущего состояния.
+2. Определение технического контракта и границ задачи.
+3. Согласование решения.
+4. Реализация ограниченного объёма изменений.
+5. Проверка тестами и анализ diff.
+6. Независимая оценка результата.
+7. Приёмка и документирование.
+
+Ключевые принципы:
+
+- одна ограниченная задача — один технический контракт;
+- явное владение состоянием и ответственность подсистем;
+- минимально достаточная реализация;
+- отсутствие необоснованных абстракций;
+- проверка результата вместо доверия к отчётам;
+- сохранение связи между требованиями, реализацией и документацией.
+
+### 4. AI-assisted Software Development
+
+AI-инструменты используются как участники инженерного процесса, а не как замена техническому проектированию и контролю качества.
+
+Практика включает:
+
+- подготовку специализированных инструкций и контекста;
+- распределение задач по ролям;
+- декомпозицию сложных требований;
+- координацию нескольких AI-партнёров;
+- контроль границ доступа и разрешений;
+- проверку изменений и результатов;
+- независимую оценку выполненной работы.
+
+В проекте документирована модель взаимодействия владельца проекта и технических AI-партнёров Phantasm и NeXuS.
+
+Владелец сохраняет окончательное решение по архитектуре, приёмке и Git-операциям.
+
+Это практический AI-assisted development workflow. Он не заявляется как автономная multi-agent платформа.
+
+### 5. Инженерные направления
+
+| Направление | Содержание | Состояние |
+|---|---|---|
+| Procedural Generation | Генерация исследовательской структуры и проверка связности | Реализована основа |
+| Character Lifecycle | Создание персонажа и управление его состоянием | Частичная реализация |
+| Persistence & Recovery | Сохранение состояния и восстановление экспедиции | Реализована основа, остаются ограничения |
+| Combat System | Тактические столкновения и обработка боевых состояний | Частичная реализация |
+| AI Agent Workflow | Инструкции, роли, декомпозиция и контроль работы AI-партнёров | Документированный и применяемый процесс |
+
+Подробные технические кейсы будут оформлены отдельно с указанием исходных требований, инженерного решения, подтверждённой реализации, результатов тестирования и ограничений.
+
+### 6. Проверка и качество
+
+Для проекта применяется автоматизированное тестирование игровых систем и интеграционных сценариев.
+
+В одном из зафиксированных прогонов на версии `9ed7ae1` было получено:
+
+- 252 теста;
+- 240 успешных;
+- 12 неуспешных;
+- 0 пропущенных.
+
+Это исторический результат конкретного прогона, а не показатель готовности проекта. Известные ошибки и ограничения учитываются при подготовке инженерных кейсов.
+
+### 7. Текущие ограничения
+
+Loom of Echo находится на стадии развития браузерного прототипа.
+
+Не следует считать реализованными:
+
+- полноценную многопользовательскую инфраструктуру;
+- постоянный общий игровой мир;
+- завершённую многоуровневую систему Depth;
+- окончательную версию игрового баланса;
+- полностью интегрированный Combat Lifecycle;
+- автономную платформу оркестрации AI-агентов.
+
+Публичные материалы не раскрывают закрытый исходный код, внутренние формулы, точные правила баланса и конфиденциальные элементы игрового мира.
+
+### 8. Что демонстрирует этот проект
+
+Loom of Echo демонстрирует практическую работу на пересечении:
+
+- Software Development;
+- AI-assisted Development;
+- AI Agent Engineering;
+- Game Systems Design;
+- System Architecture;
+- Requirements Engineering;
+- Software Testing and Verification;
+- Technical Documentation.
+
+Главная ценность кейса — не только работающий прототип, но и прослеживаемый инженерный процесс: от концепции и требований до реализации, проверки и документирования решений.
 
 ### Материалы
 
-- [Текущее состояние проекта](STATUS.md)
+- [Обзор проекта](ABOUT.md)
+- [Концепция игры](CONCEPT.md)
 - [Обзор архитектуры](ARCHITECTURE.md)
+- [Текущее состояние](STATUS.md)
 - [Игровой процесс](GAMEPLAY.md)
 - [Дорожная карта](ROADMAP.md)
-- [Публичный репозиторий](https://github.com/ExeteoS/The-Unwoven-Weave)
+- [Репозиторий портфолио](https://github.com/ExeteoS/The-Unwoven-Weave)
 
 ---
 
 ## English Version
 
-### Case Summary
+### 1. Project Overview
 
-Loom of Echo is an independent project that turns a game-world concept into testable gameplay systems and a working browser-based prototype.
+Loom of Echo is an independent game-development project focused on exploration, character progression, tactical encounters, and expedition-based gameplay in an evolving game environment.
 
-The case demonstrates more than the game idea. It documents a practical development process: requirements analysis, gameplay design, subsystem decomposition, integration, testing, and engineering decision records.
+The project combines elements of RPGs, MUDs, roguelites, and strategic preparation systems. Its long-term direction is a connected game world in which individual expeditions contribute to a broader experience.
 
-### Areas of Work
+The current artifact is a playable browser-based prototype used to develop, validate, and integrate gameplay systems.
 
-- **Game Design:** shaping the player experience, rules, and relationships between gameplay systems.
-- **System Design:** decomposing mechanics, defining subsystem responsibilities, and designing interactions.
-- **Technical Design:** translating design requirements into an implementable software structure.
-- **Prototyping:** building and incrementally extending a browser-based prototype.
-- **Testing and Debugging:** validating system behavior, investigating regressions, and fixing defects.
-- **Documentation:** keeping the concept, technical decisions, and actual implementation aligned.
+### 2. Role and Responsibilities
 
-### Engineering Approach
+I act as the project owner and lead the process of translating the original concept into concrete requirements, engineering decisions, and verifiable outcomes.
 
-Work is iterative: one system or a bounded set of related changes per stage. Behavior is validated, decisions are recorded, and only then does the next stage begin.
+My responsibilities include:
 
-Key principles:
-- minimum sufficient implementation over premature complexity;
-- explicit responsibility boundaries;
-- extensibility without unnecessary abstraction;
-- testability of important rules;
-- documentation that reflects the actual implementation.
+- concept development and game design;
+- gameplay system design;
+- requirements analysis and task decomposition;
+- defining subsystem responsibilities and boundaries;
+- organizing AI-assisted development;
+- preparing agent instructions, context, and task contracts;
+- coordinating technical AI partners;
+- reviewing implementation and test results;
+- maintaining documentation aligned with the actual project state.
 
-### What the Project Demonstrates
+### 3. Engineering Approach
 
-- translating an abstract concept into concrete system requirements;
-- systems and analytical thinking;
-- designing interconnected gameplay mechanics;
-- hands-on software implementation;
-- integration and validation of changes;
-- maintaining technical documentation and project direction.
+Development follows an iterative process with explicit scope control and validation at every stage.
 
-### Current Limitations
+The workflow:
 
-The project is at the prototype and core gameplay-loop development stage. It is not a finished commercial game or a completed multiplayer platform. This public case intentionally omits private formulas, detailed balance rules, internal algorithms, and restricted worldbuilding material.
+1. Analyze requirements and current implementation.
+2. Define the technical contract and task boundaries.
+3. Agree on the proposed solution.
+4. Implement a bounded change.
+5. Validate through tests and diff review.
+6. Independently assess the result.
+7. Accept and document the outcome.
+
+Core principles:
+
+- one bounded task per technical contract;
+- explicit state ownership and subsystem responsibilities;
+- minimum sufficient implementation;
+- avoiding unnecessary abstractions;
+- evidence-based verification;
+- traceability between requirements, implementation, and documentation.
+
+### 4. AI-assisted Software Development
+
+AI tools are integrated into the engineering workflow as technical collaborators, not as substitutes for system design or quality control.
+
+The process includes:
+
+- specialized instructions and context preparation;
+- role-based task distribution;
+- complex requirement decomposition;
+- coordination of multiple AI partners;
+- access and scope control;
+- implementation review and validation;
+- independent assessment of results.
+
+The project documents a collaboration model involving the project owner and technical AI partners, Phantasm and NeXuS.
+
+The project owner retains final authority over architecture, acceptance, and Git operations.
+
+This represents a documented and applied AI-assisted development workflow, not a claim of an autonomous multi-agent platform.
+
+### 5. Engineering Areas
+
+| Area | Scope | Status |
+|---|---|---|
+| Procedural Generation | Exploration structure generation and graph validation | Foundation implemented |
+| Character Lifecycle | Character creation and state management | Partially implemented |
+| Persistence & Recovery | State persistence and expedition recovery | Foundation implemented, limitations remain |
+| Combat System | Tactical encounters and combat-state handling | Partially implemented |
+| AI Agent Workflow | Instructions, roles, decomposition, and AI collaboration control | Documented and applied process |
+
+Detailed engineering case studies will be published separately, covering requirements, technical decisions, verified implementation, test evidence, and limitations.
+
+### 6. Verification and Quality
+
+Automated tests are used to validate gameplay systems and integration scenarios.
+
+One recorded test run on baseline `9ed7ae1` produced:
+
+- 252 tests;
+- 240 passed;
+- 12 failed;
+- 0 skipped.
+
+This is a historical result from a specific test run, not a measure of overall project completion. Known failures and limitations are included in the engineering evidence.
+
+### 7. Current Limitations
+
+Loom of Echo is still in the browser-prototype development stage.
+
+The following should not be considered implemented:
+
+- full multiplayer infrastructure;
+- a persistent shared world;
+- a complete multi-level Depth system;
+- final gameplay balance;
+- a fully integrated Combat Lifecycle;
+- an autonomous AI-agent orchestration platform.
+
+Public materials exclude private source code, internal formulas, detailed balance rules, and confidential worldbuilding content.
+
+### 8. What This Project Demonstrates
+
+Loom of Echo demonstrates practical work across:
+
+- Software Development;
+- AI-assisted Development;
+- AI Agent Engineering;
+- Game Systems Design;
+- System Architecture;
+- Requirements Engineering;
+- Software Testing and Verification;
+- Technical Documentation.
+
+The main value of this case is not only the playable prototype, but also the traceable engineering process connecting concept, requirements, implementation, validation, and documented decisions.
 
 ### Materials
 
-- [Project status](STATUS.md)
-- [Architecture overview](ARCHITECTURE.md)
-- [Gameplay overview](GAMEPLAY.md)
-- [Development roadmap](ROADMAP.md)
-- [Public repository](https://github.com/ExeteoS/The-Unwoven-Weave)
+- [Project Overview](ABOUT.md)
+- [Game Concept](CONCEPT.md)
+- [Architecture Overview](ARCHITECTURE.md)
+- [Current Status](STATUS.md)
+- [Gameplay Overview](GAMEPLAY.md)
+- [Development Roadmap](ROADMAP.md)
+- [Portfolio Repository](https://github.com/ExeteoS/The-Unwoven-Weave)
