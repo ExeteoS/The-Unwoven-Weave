@@ -16,7 +16,8 @@ This section documents selected engineering work from Loom of Echo. Each case co
 
 - [AI Agent Governance & Verification](ai-agent-workflow/README.md) — agent roles, instruction hierarchy, bounded Copilot execution, independent verification and current limitations.
   - [Evidence Registry / Реестр доказательств](ai-agent-workflow/EVIDENCE-REGISTRY.md) — policy, observed execution, verification status and open conformance checks.
-  - [Practical Cases / Практические случаи](ai-agent-workflow/PRACTICAL-CASES.md) — traceable development episodes plus initial instruction conformance exercises.\n  - [Instruction Conformance Tests / Испытания соответствия инструкциям](ai-agent-workflow/INSTRUCTION-CONFORMANCE-TESTS.md) — ICT-01 discovery and ICT-02 understanding, both PARTIAL because automatic instruction synchronization is not implemented.
+  - [Practical Cases / Практические случаи](ai-agent-workflow/PRACTICAL-CASES.md) — traceable development episodes plus initial instruction conformance exercises.
+  - [Instruction Conformance Tests / Испытания соответствия инструкциям](ai-agent-workflow/INSTRUCTION-CONFORMANCE-TESTS.md) — ICT-01 discovery and ICT-02 understanding, both PARTIAL because automatic instruction synchronization is not implemented.
 
 ## Publication principles / Принципы публикации
 
