@@ -2,7 +2,7 @@
 # Реестр доказательств управления AI-агентами
 
 **Case ID:** LOE-AGENT-001  
-**Revision:** 0.3  
+**Revision:** 0.4  
 **Evidence cutoff:** 13 December 2026  
 **Status:** Public evidence updated — initial instruction conformance tests published
 
