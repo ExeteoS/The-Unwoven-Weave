@@ -14,6 +14,10 @@ This section documents selected engineering work from Loom of Echo. Each case co
   - [Сохранение и восстановление: непрерывность Expedition на основе контрольных точек](persistence-recovery/README.md) — жизненный цикл checkpoint, безопасные границы действий, проверка Pass snapshot, восстановление без повторной генерации и результаты фокусированных тестов.
   - [Evidence Registry / Реестр доказательств](persistence-recovery/EVIDENCE-REGISTRY.md) — claim-to-source mapping, test results, limitations, and case closure record.
 
+- [AI Agent Governance & Verification](ai-agent-workflow/README.md) — agent roles, instruction hierarchy, bounded Copilot execution, independent verification and current limitations.
+  - [Evidence Registry / Реестр доказательств](ai-agent-workflow/EVIDENCE-REGISTRY.md) — policy, observed execution, verification status and open conformance checks.
+  - [Practical Cases / Практические случаи](ai-agent-workflow/PRACTICAL-CASES.md) — six traceable development episodes, including the completed Copilot test-only task with owner acceptance pending.
+
 ## Publication principles / Принципы публикации
 
 - Only implemented behavior and observed verification results are presented as facts.
