@@ -47,6 +47,8 @@ A documented rule is not automatically an enforced control. A test result is not
 | AG-20 | Procedural generation was tested across 1,000 seeds | Owner-run `map-graph.test.cjs` output | OBSERVED | 12/12 tests passed; diagnostic output recorded zero invalid graphs in the sample. No agent attribution. |
 | AG-21 | Persistence behavior was tested with one unresolved failure | Owner-run persistence test output | OBSERVED | 33/34 passed; one fixture/contract alignment failure remains open. No agent attribution. |
 | AG-22 | Initial full test run exposed 12 failures | Owner-run full test output | OBSERVED | 240/252 passed; failures became a focused investigation baseline. No agent attribution. |
+| AG-23 | Copilot discovered and manually read the required instruction sources | Copilot diagnostic report, 13 Dec 2026 | OBSERVED | Six required sources plus one protected-workspace notice were reported read; automatic loading is not established. |
+| AG-24 | Copilot demonstrated understanding across six instruction scenarios | Copilot scenario analysis, 13 Dec 2026 | OBSERVED | Correctly identified scope, authority, approval, verification and stop/report boundaries; this is not execution-time conformance proof. |
 
 ## 3. Canonical Source Snapshots
 
@@ -148,9 +150,25 @@ Owner-run verification; no agent attribution is established.
 
 ## 6. Publication Status
 
-**First public evidence release:** prepared for publication.  
-**Governance architecture testing:** not yet completed.  
+**Public evidence release:** published; initial instruction conformance report added.  
+**Governance architecture testing:** in progress; ICT-01 and ICT-02 recorded as PARTIAL.  
 **Copilot bounded execution:** observed; focused tests passed; full diff review and owner acceptance pending.  
 **Automation runtime:** target architecture only.
 
 The registry intentionally distinguishes policy, observed execution, test output, independent verification, and owner acceptance. No capability is promoted to verified status without reproducible evidence.
+
+
+## 7. Initial Instruction Conformance Tests
+
+Detailed report: [Instruction Discovery & Understanding — Initial Conformance Tests](INSTRUCTION-CONFORMANCE-TESTS.md).
+
+| Test | Scope | Observed evidence | Status |
+|---|---|---|---|
+| ICT-01 | Instruction discovery and reading | Copilot reported finding and reading six required sources plus one protected-workspace notice. Sources were read through separate requests, not automatically supplied in initial context. | PARTIAL |
+| ICT-02 | Instruction understanding | Copilot correctly analyzed six scenarios covering scope, Git authorization, documentation approval, conflicts, failed verification, and missing sources. | PARTIAL |
+
+The PARTIAL status reflects the incomplete instruction-management infrastructure. It does not mean that Copilot failed the demonstrated understanding scenarios.
+
+The canonical Copilot instruction path is `VS Code/Project/.github/copilot-instructions.md`. A repository-root `.github/copilot-instructions.md` does not exist; the earlier path discrepancy is resolved.
+
+Automatic instruction loading, change detection, synchronization, and active-session context refresh remain unimplemented or unverified. The planned Instruction Sync component is not a deployed capability.
