@@ -14,6 +14,9 @@ This section documents selected engineering work from Loom of Echo. Each case co
   - [Сохранение и восстановление: непрерывность Expedition на основе контрольных точек](persistence-recovery/README.md) — жизненный цикл checkpoint, безопасные границы действий, проверка Pass snapshot, восстановление без повторной генерации и результаты фокусированных тестов.
   - [Evidence Registry / Реестр доказательств](persistence-recovery/EVIDENCE-REGISTRY.md) — claim-to-source mapping, test results, limitations, and case closure record.
 
+- [Character Initialization & State Ownership](character-initialization/README.md) — persistent profile model, creation terminal, initial attribute allocation, Character/Run ownership boundaries, and explicit lifecycle gaps. Post-publication tests pending.
+  - [Evidence Registry / Реестр доказательств](character-initialization/EVIDENCE-REGISTRY.md) — source provenance, contract discrepancies, existing test inventory, and planned verification.
+
 - [AI Agent Governance & Verification](ai-agent-workflow/README.md) — agent roles, instruction hierarchy, bounded Copilot execution, independent verification and current limitations.
   - [Evidence Registry / Реестр доказательств](ai-agent-workflow/EVIDENCE-REGISTRY.md) — policy, observed execution, verification status and open conformance checks.
   - [Practical Cases / Практические случаи](ai-agent-workflow/PRACTICAL-CASES.md) — traceable development episodes plus initial instruction conformance exercises.
@@ -35,14 +38,15 @@ This section documents selected engineering work from Loom of Echo. Each case co
 
 ## Cross-case relationships / Связь инженерных кейсов
 
-The three cases form a connected evidence set rather than independent project summaries:
+The engineering cases form a connected evidence set rather than independent project summaries:
 
 | Case | Engineering question | Evidence contribution | Relationship |
 |---|---|---|---|
 | [Procedural Generation](procedural-generation/README.md) | Can generated route graphs satisfy structural and reachability constraints? | Real implementation excerpts, graph validation, deterministic seed testing, 1,000-seed diagnostics | Demonstrates system-level correctness criteria and repeatable technical verification. |
 | [Persistence & Recovery](persistence-recovery/README.md) | Can an expedition be saved and restored without contradictory or regenerated state? | Checkpoint lifecycle, recovery validation, test evidence, one unresolved fixture/contract failure | Demonstrates state integrity, failure visibility, and honest partial verification. |
+| [Character Initialization](character-initialization/README.md) | How is a persistent character profile created and separated from temporary Run state? | Character model, creation UI, initial allocation, deck ownership discrepancy, source-linked evidence registry | Demonstrates state ownership and lifecycle design while explicitly recording incomplete contracts. |
 | [AI Agent Governance & Verification](ai-agent-workflow/README.md) | Can AI-assisted work be bounded, reviewed, and traced to instructions and evidence? | Role model, task permissions, Copilot/Claude episodes, ICT-01/02 instruction tests, open automation requirements | Describes the engineering process used to organize and verify work across the other technical areas. |
 
-Together, the cases connect **implementation correctness**, **state and recovery integrity**, and **governance of the AI-assisted engineering process**. The governance case does not claim that the other systems were implemented by autonomous agents; owner-run test results remain attributed to the owner where authorship is not established.
+Together, the cases connect **implementation correctness**, **state and recovery integrity**, **persistent profile ownership**, and **governance of the AI-assisted engineering process**. The governance case does not claim that the other systems were implemented by autonomous agents; owner-run test results remain attributed to the owner where authorship is not established.
 
-Вместе кейсы показывают три взаимосвязанных уровня: **корректность реализации**, **целостность состояния и восстановления**, **управление AI-assisted инженерным процессом**. Кейс управления агентами не приписывает им разработку остальных систем: результаты тестов, выполненных владельцем, так и обозначены.
+Вместе кейсы показывают взаимосвязанные уровни: **корректность реализации**, **целостность состояния и восстановления**, **владение постоянным профилем**, **управление AI-assisted инженерным процессом**. Кейс управления агентами не приписывает им разработку остальных систем: результаты тестов, выполненных владельцем, так и обозначены.
