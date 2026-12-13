@@ -245,7 +245,7 @@ return {
     passId,
     checkpointId: LOE.mapState?._createId
         ? LOE.mapState._createId('checkpoint')
-        : fallbackId,
+        : 'checkpoint_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2),
     sequence,
     parentCheckpointId,
     commitSeq,
@@ -302,8 +302,13 @@ const saved = LOE.save?.saveCheckpoint?.({
 });
 
 if (!saved) {
-    // Restore the previous position and attempt state.
-    // The node action is not started.
+    node.visited = previous.visited;
+    floor.currentNodeId = previous.currentNodeId;
+    floor.currentStep = previous.currentStep;
+    floor.visitedNodes = previous.visitedNodes;
+    floor.preparation = previous.preparation;
+    floor.pendingNodeAttempt = previous.pendingNodeAttempt;
+    LOE.mapState.syncLegacy();
     return false;
 }
 return this.resumePendingNode();
