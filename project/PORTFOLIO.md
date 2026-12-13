@@ -86,7 +86,7 @@ AI-инструменты используются как участники и�
 | Combat System | Тактические столкновения и обработка боевых состояний | Частичная реализация |
 | AI Agent Workflow | Инструкции, роли, декомпозиция и контроль работы AI-партнёров | Документированный и применяемый процесс |
 
-Первый инженерный кейс опубликован: [Процедурная генерация: построение корректного графа маршрута](https://github.com/ExeteoS/The-Unwoven-Weave/blob/portfolio/engineering-cases/engineering/README.md). В нём приведены реальные фрагменты реализации, результаты фокусированного тестирования и ограничения доказательств.
+Опубликованы два инженерных кейса: [Процедурная генерация: построение корректного графа маршрута](https://github.com/ExeteoS/The-Unwoven-Weave/blob/portfolio/engineering-cases/engineering/procedural-generation/README.md) и [Сохранение и восстановление: непрерывность Expedition на основе контрольных точек](https://github.com/ExeteoS/The-Unwoven-Weave/blob/portfolio/engineering-cases/engineering/persistence-recovery/README.md). В них приведены реальные фрагменты реализации, результаты фокусированного тестирования и ограничения доказательств.
 
 ### 6. Проверка и качество
 
@@ -223,7 +223,7 @@ This represents a documented and applied AI-assisted development workflow, not a
 | Combat System | Tactical encounters and combat-state handling | Partially implemented |
 | AI Agent Workflow | Instructions, roles, decomposition, and AI collaboration control | Documented and applied process |
 
-The first engineering case is now published: [Procedural Generation: Building a Valid Route Graph](https://github.com/ExeteoS/The-Unwoven-Weave/blob/portfolio/engineering-cases/engineering/README.md). It includes real implementation excerpts, focused test results, and evidence limitations.
+Two engineering cases are now published: [Procedural Generation: Building a Valid Route Graph](https://github.com/ExeteoS/The-Unwoven-Weave/blob/portfolio/engineering-cases/engineering/procedural-generation/README.md) and [Persistence & Recovery: Checkpoint-Based Expedition Continuity](https://github.com/ExeteoS/The-Unwoven-Weave/blob/portfolio/engineering-cases/engineering/persistence-recovery/README.md). They include real implementation excerpts, focused test results, and evidence limitations.
 
 ### 6. Verification and Quality
 
