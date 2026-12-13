@@ -51,7 +51,7 @@ Loom of Echo — самостоятельный проект, в котором 
 - [Обзор архитектуры](ARCHITECTURE.md)
 - [Игровой процесс](GAMEPLAY.md)
 - [Дорожная карта](ROADMAP.md)
-- [Публичный репозиторий](https://github.com/EnumAEleeS/The-Unwoven-Weave)
+- [Публичный репозиторий](https://github.com/ExeteoS/The-Unwoven-Weave)
 
 ---
 
@@ -102,4 +102,4 @@ The project is at the prototype and core gameplay-loop development stage. It is 
 - [Architecture overview](ARCHITECTURE.md)
 - [Gameplay overview](GAMEPLAY.md)
 - [Development roadmap](ROADMAP.md)
-- [Public repository](https://github.com/EnumAEleeS/The-Unwoven-Weave)
+- [Public repository](https://github.com/ExeteoS/The-Unwoven-Weave)
