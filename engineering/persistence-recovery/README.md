@@ -5,7 +5,7 @@
 **Area:** Persistence · Checkpoint Lifecycle · State Recovery · Expedition Continuity  
 **Project:** Loom of Echo  
 **Role:** Project Owner · Game & Systems Designer · AI-assisted Development Lead  
-**Status:** Core checkpoint and Pass-restore flows implemented · focused verification with one fixture-related failure
+**Status:** Portfolio evidence closed · core checkpoint and Pass-restore flows implemented · one known test failure tracked in refactoring
 
 ## Русская версия
 
@@ -160,7 +160,7 @@ node --test tests/map-save-restore-canvas.test.cjs tests/persistence-reinitializ
 
 Тестовая фикстура подменяет `buildData()` объектом старого формата: в нём отсутствует обязательный `checkpoint` envelope. Текущий `saveAutoSlot()` перечитывает запись и вызывает `validateStoredSnapshot()`, который требует корректный envelope. Поэтому запись отвергается до очистки старых слотов, а тест получает `false` вместо ожидаемого `true`.
 
-Это указывает на несоответствие тестовой фикстуры текущему контракту сохранения. Но пока фикстура не обновлена и тест не пройден повторно, успешный сценарий Reinitialization считается **неподтверждённым тестом**. Сам порядок реализации виден в коде: новый checkpoint записывается и проверяется через `saveAutoSlot()` до удаления остальных autosave.
+Текущая диагностика указывает на рассогласование тестовой фикстуры с контрактом checkpoint envelope: фикстура не создаёт обязательную структуру, которую проверяет `saveAutoSlot()`. Это рассматривается как известная ошибка тестового сценария и открытая задача этапа рефакторинга. До обновления фикстуры и успешного повторного прогона сценарий Reinitialization остаётся **неподтверждённым тестом**. В реализации при этом виден требуемый порядок: новый checkpoint записывается и проверяется через `saveAutoSlot()` до удаления остальных autosave.
 
 Есть и более существенная граница: обработчик обычной PvE-смерти применяет игровые последствия в памяти до записи итогового death checkpoint. Если запись checkpoint не подтверждается, код фиксирует ошибку, но не откатывает уже применённые последствия. Поэтому текущие тесты подтверждают успешный сценарий и повторную обработку после успешной записи в рамках одного runtime, но не доказывают транзакционную атомарность или exactly-once поведение при аварийном завершении приложения.
 
@@ -179,7 +179,7 @@ node --test tests/map-save-restore-canvas.test.cjs tests/persistence-reinitializ
 
 **Реализовано, но подтверждено неполностью:**
 
-- успешное завершение Reinitialization и очистка старых autosave: порядок есть в реализации, соответствующий тест сейчас использует устаревшую фикстуру и не проходит;
+- успешное завершение Reinitialization и очистка старых autosave: реализация содержит запись и проверку нового checkpoint до очистки; соответствующий тест не проходит из-за рассогласования fixture с envelope contract и находится в очереди рефакторинга;
 - устойчивость death commit при сбое записи: текущая реализация не обеспечивает откат уже применённых последствий.
 
 **Не реализовано или не подтверждено этим кейсом:**
@@ -204,6 +204,8 @@ node --test tests/map-save-restore-canvas.test.cjs tests/persistence-reinitializ
 | Save/restore tests | `VS Code/Project/tests/map-save-restore-canvas.test.cjs` | `384fa1382c9530811c25a6ef45b01e83141f0233` |
 | Reinitialization tests | `VS Code/Project/tests/persistence-reinitialization.test.cjs` | `274c0fe96826b408a4f114c0f000fc5ce69b417f` |
 
+**Evidence registry:** [Persistence & Recovery — Evidence Registry](EVIDENCE-REGISTRY.md)  
+**Case closure:** CLOSED — portfolio evidence complete; implementation follow-up `LOE-PERSIST-REF-01` remains open.  
 **Source baseline:** private repository `Integration` · `332cb114132e6c2c260e4dbee5dc39325f4b21cd`  
 **Local test checkout reported:** `b692d7aab06e23ef488ff49bb29f8653f1541f2a`  
 **Verification scope:** two focused test files, 33/34 passed. The local terminal output was supplied by the project owner; the run is not presented as a CI result.
@@ -363,7 +365,7 @@ The only failing test is:
 
 Its fixture replaces `buildData()` with an older object shape that does not contain the required `checkpoint` envelope. The current `saveAutoSlot()` reads the written entry back and calls `validateStoredSnapshot()`, which requires a valid envelope. The entry is therefore rejected before old slots are pruned, and the test receives `false` instead of the expected `true`.
 
-This points to a test fixture that no longer matches the current persistence contract. However, until the fixture is updated and the test passes on a fresh run, successful Reinitialization remains **not confirmed by the test suite**. The implementation does show the intended ordering: the new checkpoint is written and validated through `saveAutoSlot()` before other autosaves are removed.
+The current diagnosis points to a mismatch between the test fixture and the checkpoint-envelope contract: the fixture does not create the required structure validated by `saveAutoSlot()`. This is tracked as a known test-scenario failure and an open refactoring task. Until the fixture is aligned and the test passes on a fresh run, successful Reinitialization remains **not confirmed by the test suite**. The implementation does show the intended ordering: the new checkpoint is written and validated through `saveAutoSlot()` before other autosaves are removed.
 
 There is also a more important boundary. The ordinary PvE death handler applies gameplay consequences in memory before writing the final death checkpoint. If that checkpoint write is not confirmed, the code records the failure but does not roll back consequences already applied. The current tests therefore establish the successful path and repeated handling after a successful write within one runtime, but they do not prove transactional atomicity or exactly-once behavior across an abrupt application failure.
 
@@ -382,7 +384,7 @@ There is also a more important boundary. The ordinary PvE death handler applies 
 
 **Implemented, but incompletely verified:**
 
-- successful Reinitialization and cleanup of old autosaves: the ordering exists in the implementation, but the corresponding test currently uses an outdated fixture and fails;
+- successful Reinitialization and cleanup of old autosaves: the implementation writes and validates the new checkpoint before cleanup; the corresponding test fails because its fixture does not match the envelope contract and is tracked for refactoring;
 - death-commit behavior when checkpoint writing fails: the current implementation does not roll back consequences already applied.
 
 **Not implemented or not established by this case:**
