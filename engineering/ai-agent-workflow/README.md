@@ -136,7 +136,7 @@ The instruction system is divided by responsibility:
 |---|---|
 | `PROJECT_WORKFLOW.md` | Project-wide authority, sources of truth, and workflow |
 | `VS Code/Project/AGENTS.md` | Mandatory context route and local workspace boundaries |
-| `.github/copilot-instructions.md` | Additional GitHub Copilot instructions |
+| `VS Code/Project/.github/copilot-instructions.md` | Additional GitHub Copilot instructions |
 | `Progression/AGENTS.md` | Technical documentation governance |
 | `AGENT-PARTNER-PROTOCOL.md` | Partner authority and task lifecycle |
 | `AGENT-ECOSYSTEM.md` | Roles, access, and known tool configuration evidence |
@@ -220,7 +220,7 @@ Private project documentation snapshots used for this case:
 |---|---|
 | `PROJECT_WORKFLOW.md` | `3ee247fb90628aec8badbc710e1b568a4de6602d` |
 | `VS Code/Project/AGENTS.md` | `9d631640dbcc356344c10a6164b1ce9321f26a68` |
-| `.github/copilot-instructions.md` | `044473301fcc1ff5466d6596fc594d4b4acf30a3` |
+| `VS Code/Project/.github/copilot-instructions.md` | `044473301fcc1ff5466d6596fc594d4b4acf30a3` |
 | `Progression/AGENTS.md` | `0ed368c410f0fe7ef2acd284977b059f646c3be2` |
 | `AGENT-PARTNER-PROTOCOL.md` | `8314f0d00ac9e556793656fe40fe66291465f144` |
 | `AGENT-ECOSYSTEM.md` (updated operational record) | `9a3de6e1d9ade9517dba777735f95464aef0e251` |
