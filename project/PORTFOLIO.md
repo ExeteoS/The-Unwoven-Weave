@@ -86,7 +86,7 @@ AI-инструменты используются как участники и�
 | Combat System | Тактические столкновения и обработка боевых состояний | Частичная реализация |
 | AI Agent Workflow | Инструкции, роли, декомпозиция и контроль работы AI-партнёров | Документированный и применяемый процесс |
 
-Подробные технические кейсы будут оформлены отдельно с указанием исходных требований, инженерного решения, подтверждённой реализации, результатов тестирования и ограничений.
+Первый инженерный кейс опубликован: [Процедурная генерация: построение корректного графа маршрута](https://github.com/ExeteoS/The-Unwoven-Weave/blob/portfolio/engineering-cases/engineering/README.md). В нём приведены реальные фрагменты реализации, результаты фокусированного тестирования и ограничения доказательств.
 
 ### 6. Проверка и качество
 
@@ -139,6 +139,7 @@ Loom of Echo демонстрирует практическую работу н
 - [Текущее состояние](STATUS.md)
 - [Игровой процесс](GAMEPLAY.md)
 - [Дорожная карта](ROADMAP.md)
+- [Инженерные кейсы](https://github.com/ExeteoS/The-Unwoven-Weave/blob/portfolio/engineering-cases/engineering/README.md)
 - [Репозиторий портфолио](https://github.com/ExeteoS/The-Unwoven-Weave)
 
 ---
@@ -222,7 +223,7 @@ This represents a documented and applied AI-assisted development workflow, not a
 | Combat System | Tactical encounters and combat-state handling | Partially implemented |
 | AI Agent Workflow | Instructions, roles, decomposition, and AI collaboration control | Documented and applied process |
 
-Detailed engineering case studies will be published separately, covering requirements, technical decisions, verified implementation, test evidence, and limitations.
+The first engineering case is now published: [Procedural Generation: Building a Valid Route Graph](https://github.com/ExeteoS/The-Unwoven-Weave/blob/portfolio/engineering-cases/engineering/README.md). It includes real implementation excerpts, focused test results, and evidence limitations.
 
 ### 6. Verification and Quality
 
@@ -275,4 +276,5 @@ The main value of this case is not only the playable prototype, but also the tra
 - [Current Status](STATUS.md)
 - [Gameplay Overview](GAMEPLAY.md)
 - [Development Roadmap](ROADMAP.md)
+- [Engineering Cases](https://github.com/ExeteoS/The-Unwoven-Weave/blob/portfolio/engineering-cases/engineering/README.md)
 - [Portfolio Repository](https://github.com/ExeteoS/The-Unwoven-Weave)
