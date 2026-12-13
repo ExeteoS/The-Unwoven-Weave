@@ -2,7 +2,7 @@
 # Практические случаи управления и проверки AI-агентов
 
 **Case ID:** LOE-AGENT-001  
-**Revision:** 0.3  
+**Revision:** 0.4  
 **Evidence cutoff:** 13 December 2026
 
 This document records practical episodes from Loom of Echo development. It distinguishes agent execution from owner-run tests and from governance rules that exist only in documentation.
