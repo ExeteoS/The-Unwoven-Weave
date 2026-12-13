@@ -20,6 +20,7 @@ This repository is the public-facing overview of the project and its development
 - [Gameplay overview](project/GAMEPLAY.md) — the player-facing gameplay loop without internal formulas or hidden mechanics.
 - [Roadmap](project/ROADMAP.md) — public development stages.
 - [Technical case](project/PORTFOLIO.md) — project work, responsibilities, and demonstrated skills.
+- [Engineering cases](engineering/README.md) — selected implementation examples and verification evidence.
 
 ## Current focus
 
@@ -59,6 +60,7 @@ Loom of Echo — независимый игровой проект, иссле�
 - [Игровой процесс](project/GAMEPLAY.md) — пользовательский игровой цикл без внутренних формул и скрытых механик.
 - [Дорожная карта](project/ROADMAP.md) — публичные этапы развития.
 - [Технический кейс](project/PORTFOLIO.md) — выполненная работа, зоны ответственности и демонстрируемые навыки.
+- [Инженерные кейсы](engineering/README.md) — примеры реализации и подтверждённые результаты проверок.
 
 ## Текущий фокус
 
